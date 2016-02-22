@@ -1,1 +1,3 @@
-Welcome to the travel-consensus wiki!
+# Welcome to the travel-consensus wiki!
+
+We have attempted to detail out as clearly as possible what we have implemented, how we have implemented it, as well as our vision for the potential of this project.
