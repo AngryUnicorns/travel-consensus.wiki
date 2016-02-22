@@ -1,5 +1,7 @@
 # Future work
 
+Here you will find details of future possible work, split into "core" and "features".
+
 ## Core
 ### Finish out signup/login
 _(Zach, add any helpful notes here?)_
