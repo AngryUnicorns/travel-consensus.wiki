@@ -15,3 +15,7 @@ Components are made with _React.createClass_ and rendered with _ReactDOM.render_
 
 ## Events
 React has event-listener methods including onClick, onSubmit, and onChange. An input box can update a state variable in real-time, and this state variable can be displayed in real time.
+
+## References
+[Good tutorial to work through](http://tylermcginnis.com/reactjs-tutorial-a-comprehensive-guide-to-building-apps-with-react/)
+[Official Facebook documentation](https://facebook.github.io/react/docs/tutorial.html)
