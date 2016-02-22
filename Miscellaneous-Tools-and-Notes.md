@@ -14,7 +14,6 @@ From within the root directory:
 
 ```sh
 npm install
-npm i --save react react-dom react-router reactify
 npm start
 ```
 
