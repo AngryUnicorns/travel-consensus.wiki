@@ -4,7 +4,7 @@ Here you will find details of future possible work, split into "core" and "featu
 
 ## Core
 ### Finish out signup/login
-Attempted implementation of Passport to handle user authentication and sessions.  More on passport can be found here: http://passportjs.org/.  Current code can be iterated on to fully implement, or another user log in and authentication method can be used.
+Attempted implementation of Passport to handle user authentication and sessions.  More on Passport can be found here: http://passportjs.org/.  Current code can be iterated on to fully implement, or another user log in and authentication method can be used.
 
 ### Based on login, make user posting dynamic
 Currently, we have a hardcoded user posting suggestions and messages. When signup/login is fully implemented, these suggestions and messages should be associated with the logged-in user.
