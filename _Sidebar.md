@@ -1,5 +1,5 @@
 # Table of Contents
-* [Getting Started](https://github.com/travel-consensus/travel-consensus/wiki/Getting-Started)
+* [Getting Started](https://github.com/travel-consensus/travel-consensus/wiki)
 * [Project Vision](https://github.com/travel-consensus/travel-consensus/wiki/Project-Vision)
 * [The Stack](https://github.com/travel-consensus/travel-consensus/wiki/Travel-Consensus-Stack)
   * [Postgres](https://github.com/travel-consensus/travel-consensus/wiki/Postgres)
