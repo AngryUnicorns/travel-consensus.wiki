@@ -35,5 +35,4 @@ An SQL query builder. See more on the [Postgresql page](https://github.com/trave
 
 ## [Ramda](http://ramdajs.com/0.19.1/index.html)
 
-Ramda is a library like underscore that has a number of useful methods. Most anywhere it is used, it is documented there or in the source file it was required from. It's got many more useful methods that you can do just about anything you need!
-
+Ramda is a library like underscore that has a number of useful methods. Most anywhere it is used, it is documented there or in the source file it was required from. It's got many more useful methods that you can use to do just about anything you need!
