@@ -32,7 +32,7 @@ To monitor file changes during development.
 
 ## [Knex](http://knexjs.org/)
 
-An SQL query builder.
+An SQL query builder. See more on the [Postgresql page](https://github.com/travel-consensus/travel-consensus/wiki/Postgresql).
 
 
 
