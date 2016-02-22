@@ -3,7 +3,7 @@
   * Heck if we know
 
 ## A little about POST_GRE_SQL
-  Postgres (and databases in general) run just like your app! Except your back-end is now your front-end and the database is the back-end. Think of a database as an external API that you can query to store, retrieve, and change information. When you initialize your Postgres operation, it creates a suite of files and processes that manage and keep track of database configuration, contents, history, and whatever else it feels like. When a Postgres server is started up, via postgres -D <data directory>, a process is set up that listens for PostGreSQL requests sent to a configured port (default 5432) that will respond with the results of its processing.
+  Postgres (and databases in general) run just like your app! Except your back-end is now your front-end and the database is the back-end. Think of a database as an external API that you can query to store, retrieve, and change information but don't really have any control over how it does what it does. When you initialize your Postgres operation, a suite of files and processes are created that manage and keep track of database configuration, contents, history, and whatever else it feels like. When a Postgres server is started up, via postgres -D <data directory>, a process is set up that listens for SQL statements sent to a configured port (default 5432) that will respond with the results of any query you send it.
 
   Our application uses [knex](http://knexjs.org/) to handle connections and queries with the database.
 
