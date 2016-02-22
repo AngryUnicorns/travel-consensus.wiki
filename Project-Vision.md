@@ -6,6 +6,9 @@ Here you will find details of future possible work, split into "core" and "featu
 ### Finish out signup/login
 _(Zach, add any helpful notes here?)_
 
+### Based on login, make user posting dynamic
+Currently, we have a hardcoded user posting suggestions and messages. When signup/login is fully implemented, these suggestions and messages should be associated with the logged-in user.
+
 ## Features
 
 ### To-do list aspect
