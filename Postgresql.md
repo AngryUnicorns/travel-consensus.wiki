@@ -17,6 +17,6 @@
   * model functionality is briefly tested.
 
 ## Getting started
-  A running server instance is _necessary_ to use the application with any of its **amazing** features. To get one up and running, check out the very explicit documentation at the top of the knexfile.js of the root project directory.
+  A running server instance is _necessary_ to use the application with any of its **amazing** features. To get one up and running, check out the very explicit documentation at the top of the [knexfile.js](https://github.com/travel-consensus/travel-consensus/blob/master/knexfile.js) of the root project directory.
 
   There is a primary process you will always go through, 'initdb db/' -> 'node lib/schema.js', when initializing a fresh database. The steps then diverge based on whether you are working on **test** or **development** (you can have both). Make sure to check out those sections of the knexfile when setting it up.
