@@ -28,7 +28,7 @@ The concept could be used for consensus making of many types, beyond trip planni
 
 ## Special branch for diving into React
 
-* I would recommend cloning both master and this branch **newBranch4Seiter**
+I would recommend cloning both master and this branch **newBranch4Seiter**
   
   
 
