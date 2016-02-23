@@ -1,5 +1,6 @@
 # Table of Contents
 * [Getting Started](https://github.com/travel-consensus/travel-consensus/wiki)
+* [View + Data](https://github.com/travel-consensus/travel-consensus/wiki/Front-end-data-flow)
 * [Project Vision](https://github.com/travel-consensus/travel-consensus/wiki/Project-Vision)
 * The Stack
   * [Postgres](https://github.com/travel-consensus/travel-consensus/wiki/Postgresql)
