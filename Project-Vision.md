@@ -28,6 +28,8 @@ The concept could be used for consensus making of many types, beyond trip planni
 
 ## Special branch for diving into React
 
+This uses a different package.json than the master, so delete the node_modules folder if you have one, switch to newBranch4Seiter and npm install, then npm start
+
 I would recommend cloning two repos and have one on **master** and the other on branch **newBranch4Seiter** 
 
 Uses localhost:3000
