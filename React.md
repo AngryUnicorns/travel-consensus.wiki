@@ -19,3 +19,4 @@ React has event-listener methods including onClick, onSubmit, and onChange. An i
 ## References
 * [Good tutorial to work through](http://tylermcginnis.com/reactjs-tutorial-a-comprehensive-guide-to-building-apps-with-react/)
 * [Official Facebook documentation](https://facebook.github.io/react/docs/tutorial.html)
+* [Egghead.io tutorial](https://egghead.io/lessons/react-state-basics)
