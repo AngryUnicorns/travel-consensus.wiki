@@ -33,8 +33,8 @@ The concept could be used for consensus making of many types, beyond trip planni
 "**git checkout newBranch4Seiter**" to access a refactored version of our project using es6 along with redux, flux, react-router, bcrypt, material-ui, and appcache(which means use hard reload and clear cache often). Webpage is updated real-time on every sublime save.
 
 This branch is very easy to follow along. It is well documented, intuitive, and simple to use react. Every component is separated into separate {name}.react.js file and the css is split into separate files as well for ease of use. Working auth and skeleton supplied by **login-flow**.
-+ Has a working signup/login but is stored locally
-+ Has working routes
++ + Has a working signup/login but is stored locally
++ + Has working routes
 
 Have at it. 
 - - Know that backend is not hooked up and this refactored webpage is using local storage. 
