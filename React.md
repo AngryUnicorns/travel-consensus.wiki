@@ -7,7 +7,7 @@ React uses Mithril-like syntax, which adds overhead in producing html: `React.cr
 React maintains a DOM. If any component changes, the data is considered _dirty_, and a virtual DOM system will immediately make an update patch in the actual DOM.
 
 ## Components
-Each component has its own scope with `this.state` (local) variables, which are not accessible outside of the component. So in order for Child components to share information, they need a common Parent component.
+Each component has its own scope with `this.state` (local) variables, which are not accessible outside of the component. So in order for Child components to have shared information, they need a common Parent component.
 
 A parent component may pass its State information on to children components using Props. The syntax to use in the parent to make a prop for a child is `<ChildName variableNameAccessibleInChild = {this.state.friends} />`. Then, whenever `this.props.variableNameAccessibleInChild` is accessed in the ChildName child, it will reflect the current state of the parent's `this.state.friends` variable.
 
