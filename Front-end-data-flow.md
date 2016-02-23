@@ -7,5 +7,5 @@ Every 2 seconds (make it faster if you want), the client asks the server for the
 We want to leave this a bit open because it will be super helpful to get in and follow the flow of code and data.
 
 Some key points:
-* Server polling is initialized at the bottom of app.js
+* Server polling is initialized at the bottom of [app.js](https://github.com/travel-consensus/travel-consensus/blob/master/client/app.js)
 * Server-interacting methods are held in the request/ directory and passed from the top through react components to where their event handling begins. (very debatable if this is proper)
