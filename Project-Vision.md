@@ -28,6 +28,8 @@ The concept could be used for consensus making of many types, beyond trip planni
 
 ### Special branch for anyone wanting to dive into React
 
-**git branch -a** to list all active repo branches.
+"**git branch -a**" to list all active repo branches.
 
-**git checkout newBranch4Seiter** to access a refactored version of our project using es6 along with redux, flux, react-router, bcrypt, and material-ui.
+"**git checkout newBranch4Seiter**" to access a refactored version of our project using es6 along with redux, flux, react-router, bcrypt, and material-ui.
+
+This branch is very easy to follow along. It is well documented, intuitive, and simple to use react. All we're missing is data binding and functional mapping.
