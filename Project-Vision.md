@@ -30,6 +30,8 @@ The concept could be used for consensus making of many types, beyond trip planni
 
 * I would recommend cloning both master and this branch **newBranch4Seiter**
 
+
+
 "**git branch -a**" to list all active repo branches.
 
 "**git checkout newBranch4Seiter**" to access a refactored version of our project using es6 along with redux, flux, react-router, bcrypt, material-ui, and appcache(which means use hard reload and clear cache often). 
