@@ -1,5 +1,5 @@
 # ReactJS
-This framework manages View. It renders Components to html (`<div>`) elements to produce a web app.
+This framework (well, library) manages View. It renders Components to html (`<div>`) elements to produce a web app.
 
 ## JSX / Virtual DOM
 React uses Mithril-like syntax, which adds overhead in producing html: `React.createElement("div", null, "Hello World")`. So we program in simplified JSX syntax which will be compiled into JS: `<div>Hello World!</div>`.
