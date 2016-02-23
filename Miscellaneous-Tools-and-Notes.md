@@ -20,6 +20,8 @@ npm start
 ## [Travis CI](https://travis-ci.org/)
 We are using Travis CI to test code before merging/deploying (depending on your workflow). In our workflow, each time a Pull Request is created, a build is triggered. You are able to see on the particular pull request whether the build failed or succeeded. You can also integrate your custom tests to run along with the build.
 
+A note on Travis and testing: don't do it. Travis will attempt to run every command in your package.json "scripts" section. If you have a "test" subject declared there, it will be very upset to find there is no configured database for Travis to use.
+
 ## [Fetch](https://www.npmjs.com/package/whatwg-fetch)
 
 This is a window.fetch JavaScript polyfill. The global fetch function is an easier way to make web requests and handle responses than using an XMLHttpRequest.
