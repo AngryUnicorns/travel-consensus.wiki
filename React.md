@@ -11,7 +11,7 @@ Each component has its own scope with `this.state` (local) variables, which are 
 
 A parent component may pass its State information on to children components using Props. The syntax to use in the parent to make a prop for a child is `<ChildName propName = {this.state.friends} />`. Then, whenever `this.props.propName` is accessed in the ChildName child, it will reflect the current state of the parent's `this.state.friends` variable.
 
-Components are made with _React.createClass_ and rendered with _ReactDOM.render_. The getInitialState property sets up any default state variables of the component. There are several other built in properties that may be used in a component, most importantly _render_. What happens in render happens on the page.
+Components are made with _React.createClass_ and rendered with _ReactDOM.render_. The _getInitialState_ property sets up any default state variables of the component. There are several other built in properties that may be used in a component, most importantly _render_. What happens in render happens on the page.
 
 ### For example
 In our code, the left sidebar ([GlobalSidebar.jsx](https://github.com/travel-consensus/travel-consensus/blob/master/client/components/GlobalSidebar.jsx)) is composed of two nested components, [TaskList.jsx](https://github.com/travel-consensus/travel-consensus/blob/master/client/components/TaskList.jsx) and [TaskItem.jsx](https://github.com/travel-consensus/travel-consensus/blob/master/client/components/TaskItem.jsx). GlobalSidebar.jsx references <TaskList /> (TaskList.jsx), and TaskList.jsx in turn makes use of <TaskItem /> (TaskItem.jsx).
