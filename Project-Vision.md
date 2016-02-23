@@ -32,6 +32,6 @@ The concept could be used for consensus making of many types, beyond trip planni
 
 "**git checkout newBranch4Seiter**" to access a refactored version of our project using es6 along with redux, flux, react-router, bcrypt, and material-ui.
 
-This branch is very easy to follow along. It is well documented, intuitive, and simple to use react. Every component is separated into separate {name}.react.js file and the css is split into separate files as well for ease of use. Working auth and skeleton supplied by **login-flow**
+This branch is very easy to follow along. It is well documented, intuitive, and simple to use react. Every component is separated into separate {name}.react.js file and the css is split into separate files as well for ease of use. Working auth and skeleton supplied by **login-flow**.
 
 Have at it.
