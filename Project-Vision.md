@@ -26,7 +26,7 @@ We envision that in concert with the "suggestions", future functionality could b
 
 The concept could be used for consensus making of many types, beyond trip planning. Upon creating a new event, the user could choose what type of event it is -- travel, a night out locally, deciding on a group project idea... ;) Each category could have individualized default tasks provided. There could also be a "free" category, to build an event from scratch.
 
-### Special branch for anyone wanting to dive into React
+## Special branch for anyone wanting to dive into React
 
 "**git branch -a**" to list all active repo branches.
 
