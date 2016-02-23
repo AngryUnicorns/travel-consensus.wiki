@@ -17,7 +17,7 @@ Components are made with _React.createClass_ and rendered with _ReactDOM.render_
 In our code, the left sidebar ([GlobalSidebar.jsx](https://github.com/travel-consensus/travel-consensus/blob/master/client/components/GlobalSidebar.jsx)) is composed of two nested components, [TaskList.jsx](https://github.com/travel-consensus/travel-consensus/blob/master/client/components/TaskList.jsx) and [TaskItem.jsx](https://github.com/travel-consensus/travel-consensus/blob/master/client/components/TaskItem.jsx). GlobalSidebar.jsx references <TaskList /> (TaskList.jsx), and TaskList.jsx in turn makes use of <TaskItem /> (TaskItem.jsx).
 
 ## Events
-React has event-listener methods including onClick, onSubmit, and onChange. An input box can update a state variable in real-time, and this state variable can be displayed in real time.
+React has event-listener methods including _onClick_, _onSubmit_, and _onChange_. An input box can update a state variable in real-time, and this state variable can be displayed in real time.
 
 ## References
 * [Good tutorial to work through](http://tylermcginnis.com/reactjs-tutorial-a-comprehensive-guide-to-building-apps-with-react/)
