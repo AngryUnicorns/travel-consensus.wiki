@@ -23,3 +23,5 @@ React has event-listener methods including onClick, onSubmit, and onChange. An i
 * [Good tutorial to work through](http://tylermcginnis.com/reactjs-tutorial-a-comprehensive-guide-to-building-apps-with-react/)
 * [Official Facebook documentation](https://facebook.github.io/react/docs/tutorial.html)
 * [Egghead.io tutorial](https://egghead.io/lessons/react-state-basics)
+* [Cheng: Refactoring React es5-es6](http://cheng.logdown.com/posts/2015/09/29/converting-es5-react-to-es6#comment-2525609803)
+* [Kris Jordan: Refactoring React es5-es6](http://www.newmediacampaigns.com/blog/refactoring-react-components-to-es6-classes)
