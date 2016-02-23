@@ -34,4 +34,7 @@ The concept could be used for consensus making of many types, beyond trip planni
 
 This branch is very easy to follow along. It is well documented, intuitive, and simple to use react. Every component is separated into separate {name}.react.js file and the css is split into separate files as well for ease of use. Working auth and skeleton supplied by **login-flow**.
 
-Have at it. Know that backend is not hooked up and this refactored webpage is using local storage. Have tasks map out their own chatrooms btw, it's not set up like that yet. Chatroom was still in development on last commit, it still requires a suggestion box.
+Have at it. 
+*Know that backend is not hooked up and this refactored webpage is using local storage. 
+*Have tasks map out their own chatrooms btw, it's not set up like that yet. 
+*Chatroom was still in development on last commit, it still requires a suggestion box.
