@@ -9,7 +9,7 @@ React maintains a DOM. If any component changes, the data is considered _dirty_,
 ## Components
 Each component has its own scope with `this.state` (local) variables, which are not accessible outside of the component. So in order for Child components to have shared information, they need a common Parent component.
 
-A parent component may pass its State information on to children components using Props. The syntax to use in the parent to make a prop for a child is `<ChildName variableNameAccessibleInChild = {this.state.friends} />`. Then, whenever `this.props.variableNameAccessibleInChild` is accessed in the ChildName child, it will reflect the current state of the parent's `this.state.friends` variable.
+A parent component may pass its State information on to children components using Props. The syntax to use in the parent to make a prop for a child is `<ChildName propName = {this.state.friends} />`. Then, whenever `this.props.propName` is accessed in the ChildName child, it will reflect the current state of the parent's `this.state.friends` variable.
 
 Components are made with _React.createClass_ and rendered with _ReactDOM.render_. The getInitialState property sets up any default state variables of the component. There are several other built in properties that may be used in a component, most importantly _render_. What happens in render happens on the page.
 
