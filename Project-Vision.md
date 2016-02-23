@@ -14,13 +14,13 @@ Currently, we have a hardcoded user posting suggestions and messages. When signu
 ### To-do list aspect
 When a new trip is created, the trip could display default "tasks". Users could remove default tasks that do not pertain to them, and create new tasks that do pertain to them.
 
-As "decisions" are made (see below), these items could be "checked-off", leaving the users with a complete vision of their progress in planning the trip. 
+As "decisions" are made (see below), these items could be marked complete, leaving the users with a complete vision of their progress in planning the trip. 
 
 ### Voting and decision-making
 
 We envision that in concert with the "suggestions", future functionality could be implemented to allow users to vote on the suggestions, and ultimately come to decisions/group consensus. This could be based on majority rule, or unanimity, etc.
 
-**For example**: The group is discussing the task "Restaurants". They need to choose two. They have six suggestions. At some point any group member could call a vote (or voting could happen on a rolling basis, depending on the implementation choice), and depending on how consensus is reached (majority, unanimous, etc), "locked" decisions would then be finalized.
+**For example**: The group is discussing the task "Restaurants". They need to choose two. They have added six suggestions altogether. At some point any group member could call a vote (or voting could happen on a rolling basis, depending on the implementation choice), and depending on how consensus is reached (majority, unanimous, etc), "locked" decisions would then be finalized.
 
 ### Beyond trips
 
